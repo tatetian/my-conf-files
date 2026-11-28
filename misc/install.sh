@@ -1,5 +1,7 @@
 #!/bin/sh
-# tmux
+
+apt-get install -y tmux
+
 cp tmux.conf ~/.tmux.conf
 cp tmux.monokai.conf ~/.tmux.monokai.conf
 # Fix tmux to access MaxOSX clipboard
